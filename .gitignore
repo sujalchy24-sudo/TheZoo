@@ -1,0 +1,122 @@
+# This .gitignore file should be placed at the root of your Unity project directory
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+Desktop.ini
+
+# User-specific files
+*.swp
+*.swo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.sln.docstates
+
+# Visual Studio cache/options
+.vscode/
+.vs/
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+Debug/
+
+# Asset meta data should be ignored when using Unity Asset Server
+*.pidb.meta
+
+# Unity auto-generated project files
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pidb.meta
+*.booproj
+*.svd
+*.opendb
+*.VC.db
+*.sln.docstates
+
+# Unity cache and build folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Local settings
+UserSettings/
+
+# Visual Studio / Rider
+.vscode/
+.vs/
+.idea/
+
+# Packages
+/Packages/packages-lock.json
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.exe
+*.dll
+*.jar
+*.war
+*.so
+*.dylib
+*.lib
+*.a
+*.ipa
+
+# Asset Store tools
+/AssetStoreTools*
+
+# Misc
+crashlytics-build.properties
+*.log
+*.log.*
+*.patch
+*.db
+*.db-shm
+*.db-wal
+
+# Ignore logs and cache
+Library/
+Logs/
+Temp/
+Obj/
+MemoryCaptures/
+
+# Ignore auto-generated plugin libs and docs
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.log.*
+*.patch
+
+# Ignore generated asset store tools
+/AssetStoreTools*
